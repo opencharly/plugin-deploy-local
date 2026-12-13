@@ -3,8 +3,8 @@
 Standalone out-of-tree DEPLOY plugin repo serving the `local` deploy substrate
 (`deploy:local`). The plugin is a Go module at `candy/plugin-deploy-local/`
 (module path `github.com/opencharly/plugin-deploy-local/candy/plugin-deploy-local`);
-the root `charly.yml` only declares `discover: candy` so the repo is a project
-and its candy is scanned.
+the root `charly.yml` declares `discover: candy`, so the repo is a project and
+its candy is scanned, and in `plugin:` the plugins its documents use.
 
 Canonical files:
 
@@ -14,7 +14,7 @@ Canonical files:
   `NewMeta()` / the `Invoke` plan walk via `kit.WalkPlans`).
 - `candy/plugin-deploy-local/schema/local.cue` — the self-contained
   `#DeployLocalPlugin`.
-- `charly.yml` — the root project manifest (`discover: candy`).
+- `charly.yml` — the root project manifest (`discover: candy`, `plugin:`).
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — user overview only; never agent guidance.
 

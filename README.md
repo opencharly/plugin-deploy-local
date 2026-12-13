@@ -56,7 +56,7 @@ my-deploy:
   provider + `NewProvider()` / `NewMeta()` / `Invoke`), `schema/local.cue` (the
   self-contained `#DeployLocalPlugin`), `host_render_test.go`,
   `schema_serve_test.go`, `cmd/serve/main.go`.
-- `charly.yml` — the root project manifest (`discover: candy`).
+- `charly.yml` — the root project manifest (`discover: candy`, `plugin:`).
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Related
