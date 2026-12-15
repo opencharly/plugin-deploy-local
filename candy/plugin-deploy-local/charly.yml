@@ -52,4 +52,4 @@ local-deploy-skill:
     owner: plugin-deploy-local
     triggers:
       - "local-target deploy / `target: local` / `host: local` (default) / SSH-host deploys / `user:` / `ssh_arg:`"
-      - "Managed `~/.config/charly/ssh_config` fragment / `charly vm create` writes Host stanza"
+      - "Managed `ssh_config` fragment in the configuration root / `charly vm create` writes Host stanza"
